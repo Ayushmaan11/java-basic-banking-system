@@ -1,0 +1,9 @@
+Java Banking Application
+Deposit 
+Withdraw 
+check balance 
+check previous transaction
+Show Menu
+exit
+
+all the operations will be carried out on a bank account 
